@@ -3,18 +3,20 @@
 ## Options
 All options are optional.
 
-|| *option* || *values* || *default* || *description* ||
-|| message  || any text or html || inner html of the matched element || the message ||
-|| type     || info, error || info || the type of message ||
-|| dismiss  || true, false || true || if true, "Click to dismiss" is appended to the message and clicking it will hide the message ||
+| option | values | default | description |
+|--------|--------|---------|-------------|
+| message  | any text or html | inner html of the matched element | the message |
+| type     | info, error | info | the type of message |
+| dismiss  | true, false | true | if true, "Click to dismiss" is appended to the message and clicking it will hide the message |
 
 ## Methods
 
-|| *method* || *arguments* || *description* ||
-|| show || none || shows the message ||
-|| hide || none || hides the message ||
-|| options || options || changes the options ||
-|| destroy || none || restores the matched element to the state it was in before the message plugin was applied ||
+| method | arguments | description |
+|--------|-----------|-------------|
+| show | none | shows the message |
+| hide | none | hides the message |
+| options | options | changes the options |
+| destroy | none | restores the matched element to the state it was in before the message plugin was applied |
 
 ## Examples
 See a live demo: http://jrummell.github.io/jquery-message
